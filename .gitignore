@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.chromedriver_temp/
+chromedriver_temp/
+chromedriver.zip
+chromedriver.exe
+*.log
